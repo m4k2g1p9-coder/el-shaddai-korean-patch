@@ -8,7 +8,7 @@ El Shaddai ASCENSION OF THE METATRON 비공식 한글패치입니다.
 
 ## 받기
 
-[El-Shaddai-Korean-Patch-v1.10.zip](https://github.com/m4k2g1p9-coder/el-shaddai-korean-patch/releases/download/v1.10/El-Shaddai-Korean-Patch-v1.10.zip) (78.3MB). [Releases](https://github.com/m4k2g1p9-coder/el-shaddai-korean-patch/releases)에서도 받을 수 있습니다.
+[El-Shaddai-Korean-Patch-v1.00.zip](https://github.com/m4k2g1p9-coder/el-shaddai-korean-patch/releases/download/v1.00/El-Shaddai-Korean-Patch-v1.00.zip) (78.3MB). [Releases](https://github.com/m4k2g1p9-coder/el-shaddai-korean-patch/releases)에서도 받을 수 있습니다.
 
 ## 설치
 
@@ -20,14 +20,6 @@ El Shaddai ASCENSION OF THE METATRON 비공식 한글패치입니다.
 게임 폴더가 있는 드라이브에 약 1GB의 여유 공간이 필요합니다.
 
 되돌리려면 `원상복구.cmd`를 실행해 창의 **[원상복구]**를 누릅니다. 세이브는 건드리지 않습니다. 설치 상태는 `상태확인.cmd`로 볼 수 있습니다. Steam 업데이트 전에는 먼저 원상복구하세요. 게임 버전이 달라 설치가 멈추면 패치도 새 버전이 필요합니다.
-
-## 바뀐 점
-
-### v1.10
-
-v1.00에는 게임이 영어로 나오고, 저장 파일이 생기면 런처에서 언어를 바꿀 수 없는 결함이 있었습니다. v1.10에서 고쳤습니다. v1.00을 설치했다면 원상복구하지 않고 v1.10의 `설치.cmd`를 그대로 실행하면 됩니다. 세이브는 건드리지 않습니다.
-
-게임 안 옵션의 자막 항목도 "일본어" 대신 "한국어"로 표시됩니다.
 
 ## 알려진 제한
 
